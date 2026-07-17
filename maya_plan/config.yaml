@@ -1,0 +1,27 @@
+name: "Maya Plan"
+description: "Interface domotique avancée pour Home Assistant."
+version: "1.0.22"
+slug: "maya_plan"
+init: false
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+startup: "application"
+boot: "auto"
+ingress: true
+ingress_port: 3001
+ports:
+  3001/tcp: 3001
+homeassistant_api: true
+panel_icon: "mdi:home-assistant"
+panel_title: "Maya Plan"
+panel_admin: false
+map:
+  - config:rw
+options:
+  ha_token: ""
+schema:
+  ha_token: "password"
